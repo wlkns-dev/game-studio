@@ -44,3 +44,9 @@ Akzeptanzkriterien / unabhängiger Prüfer =
 ## Entscheidung
 
 Die Studioleitung entscheidet über Umfang und Verwendung von v0.19.0. Merge und Veröffentlichung bleiben gesonderte Entscheidungen. Der Vorschlag beruht auf dem Abnahmestand 16d685a. Dieselbe Codex-Sitzung nutzte für die Vorbereitung das Profil [R-025](../roles/R-025.md), die genannten Quellen und die Arbeitsanweisungen zur Rollenwahl, Planung und Entscheidungsdokumentation. Keine zusätzliche Instanz oder unabhängige Release-Prüfung wurde eingesetzt.
+
+## Abnahme und Betriebsumfang
+
+Die Studioleitung hat PR #4 und den Vorschlag am 14.12.2026 abgenommen. Freigegeben ist beaufsichtigte, mandatsgebundene Spieleentwicklung. Die Studioleitung legt den Umfang je Auftrag fest und beaufsichtigt die Arbeit. Mandatsbezogene lesende Git-Zugriffe sind zulässig. Externe Schreibaktionen erfordern eine gesonderte Freigabe.
+
+Unbeaufsichtigte autonome Arbeit bleibt gesperrt. Die offenen technischen Befunde betreffen Messung und Durchsetzung von Gesamtlimits, A0-Sperren, den sitzungsübergreifenden Stopp sowie die Wiederherstellung lokaler Stände und den Nachweis der Kontexttrennung. Der GitHub-Release dokumentiert den exakten Commit. Der nächste Auftrag ist GAME-001.

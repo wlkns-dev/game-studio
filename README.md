@@ -1,6 +1,6 @@
-# Game Studio – Dokumentationsbaseline v0.18.0
+# Game Studio – Operativer Studio-Release v0.19.0
 
-Stand: 14.12.2026. Dokumentationsabschluss, keine praktische Studioabnahme.
+Stand 14.12.2026. Die Studioleitung hat die beaufsichtigte, mandatsgebundene Spieleentwicklung freigegeben. Die Betriebsgrenzen stehen im [Release-Bericht](reports/STUDIO-004.md#abnahme-und-betriebsumfang).
 
 ## Einstieg
 
