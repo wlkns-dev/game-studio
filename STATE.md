@@ -16,4 +16,4 @@ Push und Pull Request gegen develop sind freigegeben. Vor einer Integration den 
 
 ## STUDIO-004
 
-Nächster Auftrag ist die Vorbereitung von v0.19.0 als künftige Grundlage des ersten Spielprojekts. Release und Spielstart sind offen.
+Der [Release-Vorschlag v0.19.0](reports/STUDIO-004.md) liegt der Studioleitung zur Entscheidung vor. Release und Spielstart sind offen.
