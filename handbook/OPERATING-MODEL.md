@@ -4,7 +4,7 @@
 
 ## 1. Auftrag und Geltung
 
-Ein bis zwei Menschen führen ein Studio mit dynamisch eingesetzten KI-Kompetenzen. Ziel sind abgenommene, spielbare Produkte bei geringem menschlichem Betreuungsaufwand. Dieses Modell ist technologie- und personalneutral in der Ausführung; es legt weder Engine noch Agentenplattform fest. Die folgenden Kapitel sind die maßgeblichen Betriebsregeln. Die separate Datei studio-reference-library-v0.17.0.md ist eine Referenzbibliothek, keine zusätzliche Pflichtprozesskette. Bei Widerspruch gilt der Kernstandard. Keine Freigabe allein aufgrund eines KI-Selbstberichts.
+Ein bis zwei Menschen führen ein Studio mit dynamisch eingesetzten KI-Kompetenzen. Ziel sind abgenommene, spielbare Produkte bei geringem menschlichem Betreuungsaufwand. Dieses Modell ist technologie- und personalneutral in der Ausführung; es legt weder Engine noch Agentenplattform fest. Die folgenden Kapitel sind die maßgeblichen Betriebsregeln. Die separate Datei [studio-reference-library-v0.17.0.md](../reference/studio-reference-library-v0.17.0.md) ist eine Referenzbibliothek, keine zusätzliche Pflichtprozesskette. Bei Widerspruch gilt der Kernstandard. Keine Freigabe allein aufgrund eines KI-Selbstberichts.
 
 ## 2. Governance und Projektmandat
 
