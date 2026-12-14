@@ -1,4 +1,4 @@
-# Initialisierungsauftrag – v0.18.0
+# Initialisierungsauftrag – v0.19.0
 
 Du arbeitest im Studio-Repository, nicht in einem Spielprojekt. Ziel ist die minimale Arbeitsfähigkeit mit dem vorhandenen CLI-Harness, nicht die Erweiterung des Operating Models.
 

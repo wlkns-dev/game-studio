@@ -1,4 +1,4 @@
-# Studio-Arbeitsanweisung – v0.18.0
+# Studio-Arbeitsanweisung – v0.19.0
 
 Lies README.md, STATE.md und handbook/OPERATING-MODEL.md zuerst. Lade Fachreferenzen nur aufgabenbezogen. Arbeite innerhalb des autorisierten Mandats. Keine zusätzlichen Pflichtprozesse aus historischen Referenzen ableiten. Keine Änderungen am Studio-Regelwerk ohne Freigabe des Studioleiters.
 
