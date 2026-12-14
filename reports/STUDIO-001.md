@@ -11,9 +11,13 @@ Am 14.12.2026 wurde das Startpaket v0.18.0 für wlkns-dev/game-studio auf dem Br
 
 ## Offene Verweise im Original
 
-- `handbook/OPERATING-MODEL.md` und `reference/home.md` erwähnen jeweils die separate Datei `studio-reference-library-v0.17.0.md`. Sie fehlt in Archiv und Manifest.
-- 239 Markdown-Fragmentlinks in 37 Dateien haben keine erkennbaren gleichnamigen lokalen Anker oder passenden einfachen Überschriften. Für jede Zielkennung existiert eine separate Markdown-Datei. Beispielsweise verweist `information/I-06.md` auf `#A-015`, der Inhalt liegt in `artifacts/A-015.md`. Die Navigation kann auf GitHub scheitern. Die Prüfung erfolgte statisch.
+- **DOC-001 – Fehlende historische Referenzdatei.** `handbook/OPERATING-MODEL.md` und `reference/home.md` erwähnen jeweils die separate Datei `studio-reference-library-v0.17.0.md`. Sie fehlt in Archiv und Manifest.
+- **DOC-002 – Lokale Sprungziele in Markdown.** 239 Markdown-Fragmentlinks in 37 Dateien haben keine erkennbaren gleichnamigen lokalen Anker oder passenden einfachen Überschriften. Für jede Zielkennung existiert eine separate Markdown-Datei. Beispielsweise verweist `information/I-06.md` auf `#A-015`, der Inhalt liegt in `artifacts/A-015.md`. Die Navigation kann auf GitHub scheitern. Die Prüfung erfolgte statisch.
 
-## Freigabestand
+## Abnahme durch die Studioleitung
 
-Die Paketdateien einschließlich HTML und Operating Model bleiben unverändert. Kein Bootstrap, kein Spiel-Repository und kein Merge. Die technische Grundlage liegt zur Prüfung vor. Die Studio-Initialisierung wartet auf die Freigabe der Studioleitung.
+Die Studioleitung hat STUDIO-001 abgenommen. DOC-001 und DOC-002 sind als bekannte Dokumentationsmängel akzeptiert und bleiben für einen separaten Korrekturauftrag offen. Die Studio-Initialisierung bleibt einem Folgeauftrag vorbehalten.
+
+Bei der Abnahmeprüfung stimmten alle 242 Manifest-Prüfsummen. Der Abgleich mit dem entpackten Archiv bestätigte alle 243 Originaldateien einschließlich des Manifests bytegenau.
+
+Für künftige Aufträge gelten GitFlow mit `main`, `develop` sowie `feature/`, `release/` und `hotfix/` und Conventional Commits. PR #1 behält seinen bestehenden Importbranch.
