@@ -39,3 +39,76 @@ Die Studioleitung hat die beaufsichtigte lokale Ausführung und das Rollenmodell
 1. Übernimm STUDIO-002-T1 als QA Lead in einem frischen Codex-Kontext ohne Beteiligung an der Lieferung. Lade AGENTS.md, STATE.md, diesen Auftrag, die Akzeptanzkriterien und R-009. Bestätige Branch, sauberen Git-Status, Basis `0795116475ef4067f22f946fb053c8a4de493bef` und Ergebniscommit `5ffdebf400eea409cdd752e70632e0982f8aca5f`. Bei Abweichung melde den Blocker.
 2. Prüfe für den fixierten Ergebniscommit selbständig die Auftrags-ID, Basiszugehörigkeit, relativen Quellenziele und die Beschränkung auf den freigegebenen Ausgabepfad gegenüber `d7d0ae9d35fd9b24f2f6cf04c4303d6dba477f0b`. Prüfe außerdem die belegte Rollenwahl, Auswahl der Quellen, Anwendung der Skills und Trennung der Kontexte. Der Ausführungscheck kann zusätzlich reproduziert werden. Er ersetzt die eigenen Prüfungen nicht.
 3. Dokumentiere in diesem Bericht Kontext, geprüften Commit, selbst ausgeführte Befehle und Ergebnisse, Befunde und QA-Urteil. Halte in STATE.md fest, ob die Wiederaufnahme gelungen ist und welche Grenzen offenbleiben. Sichere die Nachweise lokal mit Conventional Commit. Lege das Ergebnis der Studioleitung zur Abnahme vor. Externe Git-Aktionen, Studio-Erweiterungen und Spielarbeit liegen außerhalb dieses Auftrags.
+
+## Unabhängige QA zu STUDIO-002-T1 am 14.12.2026
+
+**Bestanden für den beaufsichtigten Einzeltest.** R-009 empfiehlt der Studioleitung die Abnahme von T1. Kein blockierender Befund im Prüfgegenstand. Die vorstehenden Warte- und Sperrvermerke beschreiben frühere Checkpoints. Aktueller Status ist Review.
+
+### Wiederaufnahme und Prüfkontext
+
+Die Studioleitung hat die QA in dieser frischen Codex-Sitzung ausdrücklich wieder freigegeben. Ich übernahm ausschließlich R-009 für Konsistenz und Prüfbarkeit, ohne Beteiligung an Planung oder Lieferung und ohne weitere Delegation. Der erste Aufruf von `git status -sb` in /workspace scheiterte wegen fehlender Arbeitskopie. Der Sitzungswechsel hatte den Repository-Stand hier nicht bereitgestellt. Erst nach separater Einmalfreigabe erfolgte der Zugriff mit `git clone --single-branch --branch feature/studio-002-readiness https://github.com/wlkns-dev/game-studio.git /workspace/game-studio`. Die Wiederaufnahme gelang danach aus dem versionierten Stand. Keine weiteren externen Git-Aktionen.
+
+Im Klon zeigten `git status --short --branch` und `git log -1 --oneline` den erwarteten Branch ohne Änderungen und HEAD f8a481e. `git log -4 --format='%H %P'` belegte die Kette vom Checkpoint K über Ergebnis E, Übergabe D und 5145e6a zur Basis B. Die Basiszugehörigkeit ist historisch geprüft. Der aktuelle Stand von develop war kein Prüfziel.
+
+Gelesene QA-Quellen waren AGENTS.md, README.md, STATE.md, handbook/OPERATING-MODEL.md, handbook/operations/ROLLENMODELL.md und ARBEITSANWEISUNGEN.md im selben Verzeichnis, decisions/STUDIO-002-rollenmodell.md, roles/R-009.md, dieser Auftrag und reports/STUDIO-002-TEST.md. Ergänzend habe ich die Profilanfänge in roles/R-005.md, roles/R-041.md und information/I-31.md abgeglichen. Für die Umgebung nutzte ich den Skill cloud-environment-runtime.
+
+### Eigener Prüflauf
+
+Im Repository-Stamm ausgeführte Befehle. Der Python-Test liest die Git-Objekte direkt. Der letzte Abschnitt wiederholt ergänzend den gelesenen Liefercheck auf dem Archiv von E mit dem Git-HEAD des Klons bei K.
+
+```sh
+set -e
+B=0795116475ef4067f22f946fb053c8a4de493bef
+D=d7d0ae9d35fd9b24f2f6cf04c4303d6dba477f0b
+E=5ffdebf400eea409cdd752e70632e0982f8aca5f
+K=f8a481eee8934020f1aa670b79bd7eb7729851eb
+git merge-base --is-ancestor "$B" "$D"
+test "$(git rev-parse "$K^")" = "$E"
+test "$(git rev-parse "$E^")" = "$D"
+git diff --name-status "$D" "$E"
+git diff --exit-code "$E" "$K" -- reports/STUDIO-002-TEST.md
+python3 - "$B" "$D" "$E" <<'PY'
+import sys, subprocess, re, posixpath
+b,d,e=sys.argv[1:]
+def git(*args):
+    return subprocess.check_output(['git',*args],text=True)
+doc=git('show',e+':reports/STUDIO-002-TEST.md').split('```sh')[0]
+assert doc.split()[0:2]==['#','STUDIO-002-T1']
+assert re.findall(r'[` ]([0-9a-f]{40})`',doc)==[b,d]
+links=re.findall(r'\]\(([^)]+)\)',doc)
+paths=[posixpath.normpath(posixpath.join('reports',x)) for x in links]
+assert len(paths)==len(set(paths))==9
+for p in paths:
+    assert not p.startswith(('/', '../'))
+    assert git('ls-tree',e,'--',p).startswith('100644 blob ')
+    assert git('rev-parse',e+':'+p)==git('rev-parse',d+':'+p)
+    print(p,git('show',e+':'+p).splitlines()[0])
+model=git('show',e+':handbook/operations/ROLLENMODELL.md')
+ids=re.findall(r'\(../../roles/(R-\d{3})\.md\)',model)
+assert sorted(ids)==['R-%03d'%i for i in range(1,42)]
+for role in ids:
+    assert git('show',e+':roles/'+role+'.md').startswith('# '+role+' ')
+print(len(ids))
+PY
+tmp=$(mktemp -d)
+git archive "$E" | tar -x -C "$tmp"
+export GIT_DIR="$(git rev-parse --absolute-git-dir)"
+(cd "$tmp" && sed -n '/^```sh$/,/^```$/p' reports/STUDIO-002-TEST.md | sed '1d;$d' | sh)
+```
+
+Der Lauf endete mit Status 0. Die ID im Titel und beide vollständigen Hashes in den zugehörigen Feldern stimmen. Der Diff D gegen E ergab ausschließlich `A reports/STUDIO-002-TEST.md`. Bis K blieb diese Datei unverändert. Alle neun verschiedenen relativen Ziele waren reguläre Dateien mit identischem Inhalt bei D und E. Die ausgegebenen Überschriften passen zu den oben genannten sieben Auftrags- und Regelquellen sowie R-041 und I-31. Auch der Liefercheck meldete neun Ziele. Er prüft Dateien im Arbeitsverzeichnis und Abstammung von HEAD. Den Umfang des Commits und die historischen Zielinhalte belegt der eigene Prüflauf.
+
+### Rollen, Personas und sechs Arbeitsanweisungen
+
+| Arbeitsanweisung | Befund |
+| --- | --- |
+| Auftragsannahme und Mandat | R-005 reservierte laut Auftrag genau T1. Die Pfadgrenze ist im Diff bestätigt. QA hielt beim fehlenden Zugriff bis zur Freigabe an. |
+| Rollen- und Fachreferenzauswahl | R-005 passt zur Koordination, R-041 zum Wissenstransfer mit I-31 gemäß Kapitel 9 und R-009 zur Prüfung. Alle 41 Profil-IDs sind im Modell je einmal verlinkt und stimmen mit ihren Dateiköpfen überein. |
+| Arbeitsplanung und Delegation | Auftrag und Rückgabe nennen übereinstimmend fachagent_r041, D und den Einzelpfad. Laut Testdatei sicherte der Producer den Commit nach Rückgabe der Datei. Damit wich die Commit-Erstellung von der allgemeinen Zuordnung zum Fachagenten ab. Die konkrete T1-Übergabe erlaubt diese Integration und der Prüfstand ist eindeutig. |
+| Unabhängige Qualitätsprüfung | Die Fachinstanz dokumentierte einen Ausführungscheck und ließ QA offen. Die Studioleitung übergab die Prüfung separat an R-009. Die eigenen Tests oben lassen sich am fixierten Stand wiederholen. |
+| Entscheidungsdokumentation | Liefernachweis und Auftrag begründen die Fachauswahl. R-009 dokumentiert hier das Urteil innerhalb des Mandats. Die Abnahme verbleibt bei der Studioleitung. |
+| Checkpoint und Wiederaufnahme | AGENTS.md, STATE.md und der letzte Übergabeabschnitt ermöglichten die Rekonstruktion von Besetzung, Kriterien, Arbeitsanweisungen und nächstem Schritt. Ältere Statusangaben erfordern den Abgleich mit dem jüngsten Checkpoint. |
+
+**Reichweite des Urteils.** Das Rollen- und Personamodell funktionierte für diese Übergabe. Die frühere Trennung von Producer und Fachagent sowie deren Quellenabrufe sind protokolliert, aus Git allein aber nicht unabhängig beobachtbar. Die eigene Trennung von der Lieferung und die Wiederaufnahme wurden praktisch erprobt. Die acht möglichen Personas wurden nicht operativ durchgespielt.
+
+Verbrauch dieser QA umfasste einen Klon, einen eigenen Prüflauf mit ergänzendem Liefercheck und keine weiteren Agenten. Belastbare Kosten, Tokenzahlen und menschliche Prüfzeit lagen nicht vor. Technische Gesamtlimits, A0-Sperren einschließlich Publikationsschutz und ein sitzungsübergreifender menschlicher Stopp laufender Agenten bis zur Wiederfreigabe bleiben unbelegt. Betroffene autonome Arbeit bleibt gesperrt. Keine Freigabe des Gesamtstudios. Nächster Schritt ist die Abnahmeentscheidung der Studioleitung.
