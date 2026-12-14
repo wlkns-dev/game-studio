@@ -4,7 +4,7 @@
 
 <div class="flow">
 
-[<span class="small">01 · G1</span>**Discovery**Vision & Mandat](#G1)[<span class="small">02 · G2</span>**Validation**Spielbarer Kern](#G2)[<span class="small">03 · G3</span>**Preproduction**Vertical Slice](#G3)[<span class="small">04 · G4</span>**Production**Alpha und Beta](#G4)[<span class="small">05 · G6</span>**Release**Geprüfter Release Candidate](#G6)[<span class="small">06 · Betrieb</span>**Lifecycle**Betrieb und Weiterentwicklung](#lifecycle)
+[<span class="small">01 · G1</span>**Discovery**Vision & Mandat](../quality-gates/G1.md)[<span class="small">02 · G2</span>**Validation**Spielbarer Kern](../quality-gates/G2.md)[<span class="small">03 · G3</span>**Preproduction**Vertical Slice](../quality-gates/G3.md)[<span class="small">04 · G4</span>**Production**Alpha und Beta](../quality-gates/G4.md)[<span class="small">05 · G6</span>**Release**Geprüfter Release Candidate](../quality-gates/G6.md)[<span class="small">06 · Betrieb</span>**Lifecycle**Betrieb und Weiterentwicklung](lifecycle.md)
 
 </div>
 
@@ -39,67 +39,67 @@ P-001 bis P-011 bleiben Fachdisziplinen mit stabilen IDs, nicht sequenzielle Fre
 
 <span class="small">P-001</span>
 
-### [Game Vision <span class="arrow">↗</span>](#P-001)
+### [Game Vision <span class="arrow">↗</span>](../processes/P-001.md)
 
 Historische Fachreferenz, keine zusätzliche Freigabephase.
 
 <span class="small">P-002</span>
 
-### [Game Concept <span class="arrow">↗</span>](#P-002)
+### [Game Concept <span class="arrow">↗</span>](../processes/P-002.md)
 
 Historische Fachreferenz, keine zusätzliche Freigabephase.
 
 <span class="small">P-003</span>
 
-### [Feasibility Analysis <span class="arrow">↗</span>](#P-003)
+### [Feasibility Analysis <span class="arrow">↗</span>](../processes/P-003.md)
 
 Historische Fachreferenz, keine zusätzliche Freigabephase.
 
 <span class="small">P-004</span>
 
-### [Technical Design <span class="arrow">↗</span>](#P-004)
+### [Technical Design <span class="arrow">↗</span>](../processes/P-004.md)
 
 Historische Fachreferenz, keine zusätzliche Freigabephase.
 
 <span class="small">P-005</span>
 
-### [Creative Design <span class="arrow">↗</span>](#P-005)
+### [Creative Design <span class="arrow">↗</span>](../processes/P-005.md)
 
 Historische Fachreferenz, keine zusätzliche Freigabephase.
 
 <span class="small">P-006</span>
 
-### [Production Planning <span class="arrow">↗</span>](#P-006)
+### [Production Planning <span class="arrow">↗</span>](../processes/P-006.md)
 
 Historische Fachreferenz, keine zusätzliche Freigabephase.
 
 <span class="small">P-007</span>
 
-### [Prototyping <span class="arrow">↗</span>](#P-007)
+### [Prototyping <span class="arrow">↗</span>](../processes/P-007.md)
 
 Historische Fachreferenz, keine zusätzliche Freigabephase.
 
 <span class="small">P-008</span>
 
-### [Production <span class="arrow">↗</span>](#P-008)
+### [Production <span class="arrow">↗</span>](../processes/P-008.md)
 
 Historische Fachreferenz, keine zusätzliche Freigabephase.
 
 <span class="small">P-009</span>
 
-### [Quality Assurance <span class="arrow">↗</span>](#P-009)
+### [Quality Assurance <span class="arrow">↗</span>](../processes/P-009.md)
 
 Historische Fachreferenz, keine zusätzliche Freigabephase.
 
 <span class="small">P-010</span>
 
-### [Release <span class="arrow">↗</span>](#P-010)
+### [Release <span class="arrow">↗</span>](../processes/P-010.md)
 
 Historische Fachreferenz, keine zusätzliche Freigabephase.
 
 <span class="small">P-011</span>
 
-### [Maintenance <span class="arrow">↗</span>](#P-011)
+### [Maintenance <span class="arrow">↗</span>](../processes/P-011.md)
 
 Historische Fachreferenz, keine zusätzliche Freigabephase.
 
