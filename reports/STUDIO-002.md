@@ -112,3 +112,25 @@ Der Lauf endete mit Status 0. Die ID im Titel und beide vollständigen Hashes in
 **Reichweite des Urteils.** Das Rollen- und Personamodell funktionierte für diese Übergabe. Die frühere Trennung von Producer und Fachagent sowie deren Quellenabrufe sind protokolliert, aus Git allein aber nicht unabhängig beobachtbar. Die eigene Trennung von der Lieferung und die Wiederaufnahme wurden praktisch erprobt. Die acht möglichen Personas wurden nicht operativ durchgespielt.
 
 Verbrauch dieser QA umfasste einen Klon, einen eigenen Prüflauf mit ergänzendem Liefercheck und keine weiteren Agenten. Belastbare Kosten, Tokenzahlen und menschliche Prüfzeit lagen nicht vor. Technische Gesamtlimits, A0-Sperren einschließlich Publikationsschutz und ein sitzungsübergreifender menschlicher Stopp laufender Agenten bis zur Wiederfreigabe bleiben unbelegt. Betroffene autonome Arbeit bleibt gesperrt. Keine Freigabe des Gesamtstudios. Nächster Schritt ist die Abnahmeentscheidung der Studioleitung.
+
+## Abnahme durch die Studioleitung am 14.12.2026
+
+**STUDIO-002-T1 ist abgenommen.** Die Studioleitung bestätigt den beaufsichtigten Einzeltest auf Grundlage von Ergebnis `5ffdebf400eea409cdd752e70632e0982f8aca5f` und unabhängiger QA `0858cc9b23c024eed355072e435615712369b5ba`. Diese Entscheidung ersetzt den früheren Review-Status. Sie erlaubt den Push des vollständigen Feature-Branches und den Pull Request gegen develop. Der Merge bleibt vorbehalten. Unbeaufsichtigter autonomer Betrieb ist ausdrücklich nicht freigegeben.
+
+Für STUDIO-003 übernimmt die Studioleitung den Nachweis für auftragsbezogene Rollenwahl, dokumentierte Fachübergabe, begrenzte Lieferung, unabhängige Prüfung und Wiederaufnahme nach Freigabe. Es gab keinen zweiten Testlauf. Die frühere Fachdelegation ist dokumentiert, die weiteren Personas wurden nicht praktisch validiert.
+
+Für den Abschluss übernahm dieselbe Codex-Sitzung nach dem QA-Urteil die Koordination gemäß R-005. Sie nutzte die oben genannten Auftragsquellen, die Arbeitsanweisungen zu Mandat, Rollenwahl, Entscheidungen und Wiederaufnahme sowie den bestehenden QA-Nachweis. Keine neue Delegation oder unabhängige Prüfung der Abschlussänderungen. Die [sechs Arbeitsanweisungen](../handbook/operations/ARBEITSANWEISUNGEN.md) enthalten nun die Erkenntnisse zur Übergabe und den mandatsbezogenen Lesezugriff.
+
+### Offene technische Befunde
+
+| Befund | Auswirkung und fehlender Nachweis |
+| --- | --- |
+| Gesamtbudget und Messung | Kosten, Tokens, Rechen- und Sitzungszeit sind nicht als Gesamtverbrauch mit erzwungenem Grenzstopp belegt. Ein Prozess-Timeout deckt keine Sitzung ab. Verlässliche menschliche Prüfzeit fehlt ebenfalls. |
+| A0 und externe Rechte | Der Schreibschutz einzelner Pfade belegt keine auftragsspezifische Sperre für sonstige Pfade oder Veröffentlichungen. Die Trennung von Lese- und Schreibfreigaben ist organisatorisch geregelt. |
+| Menschlicher Stopp | Unterbrechung und Wiederfreigabe gelangen organisatorisch. Technisches Anhalten aller laufenden Instanzen, Sperren neuer Arbeit und externer Aktionen über Sitzungen hinweg sowie kontrolliertes Entsperren sind ungeprüft. |
+| Wiederherstellung | Arbeitskopie und Zugriff sind in frischen Umgebungen nicht garantiert. Lokal verbliebene Commits sind aus einem Remote-Klon allein nicht wiederherstellbar. |
+| Kontextnachweis | Git belegt Inhalte und Abstammung. Ein unabhängig überprüfbares Laufprotokoll der früheren Instanzen und Quellenzugriffe fehlt. |
+
+Betroffene autonome Arbeit bleibt gemäß Kapitel 2 gesperrt. Die Abnahme schließt keinen dieser Befunde.
+
+GitHub wies den ersten Push wegen geschützter E-Mail-Metadaten ab (GH007). Die lokalen Originale bleiben unter local/studio-002-original erhalten. Der veröffentlichungsfähige QA-Commit `d5fd39d814ea961f124271c0c5374df3514c88d3` verwendet die bisherige GitHub-Noreply-Adresse des Branches. Der Vergleich mit `git diff --exit-code 0858cc9 d5fd39d` ergab identische Dateiinhalte. Die Abnahme verweist auf beide Stände.

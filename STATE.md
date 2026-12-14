@@ -2,13 +2,18 @@
 
 - Dokumentationsbaseline erstellt; fachlicher Pilotstandard v0.17.0 unverändert.
 - Webseite v0.17.1 unverändert archiviert.
-- Praktische Validierung, unabhängige Abnahme und Auditabschluss offen.
+- Gesamtvalidierung, Studioabnahme und Auditabschluss offen.
 - Kein Spiel beauftragt, keine Engine gewählt, keine Studio-Software vorgesehen.
 - Nach Readiness-Abnahme: separater Spielauftrag und eigenes Repository.
 
-## STUDIO-002
+## STUDIO-002 und STUDIO-003
 
-- STUDIO-002-T1 steht am 14.12.2026 in **Review**. Die Studioleitung hat die QA wieder freigegeben. Die frische Sitzung benötigte eine eigene Freigabe zum einmaligen Klonen. Danach gelang die Wiederaufnahme auf `feature/studio-002-readiness` am sauberen Checkpoint `f8a481eee8934020f1aa670b79bd7eb7729851eb`.
-- R-009 hat den unveränderten Ergebniscommit `5ffdebf400eea409cdd752e70632e0982f8aca5f` unabhängig geprüft. Der beaufsichtigte Einzeltest ist bestanden. [Prüflauf, Rollenbewertung und Grenzen](reports/STUDIO-002.md#unabhängige-qa-zu-studio-002-t1-am-14122026) sind lokal dokumentiert.
-- Technische Gesamtbudgets, A0-Sperren und sitzungsübergreifender Stopp bis zur Wiederfreigabe bleiben unbelegt. Betroffene autonome Arbeit bleibt gesperrt. Kosten, Tokens und menschliche Prüfzeit sind nicht verlässlich erfasst.
-- Nächster Schritt ist die Abnahme von T1 durch die Studioleitung. Bei Wiederaufnahme lokalen QA-Commit und Arbeitsbaum prüfen. Kein Push oder Merge freigegeben.
+Die Studioleitung hat STUDIO-002-T1 am 14.12.2026 als beaufsichtigten Einzeltest abgenommen. STUDIO-003 übernimmt den [QA-Nachweis und die Abnahme](reports/STUDIO-002.md#abnahme-durch-die-studioleitung-am-14122026) ohne Wiederholung. Die Wiederaufnahme am Checkpoint f8a481e gelang nach autorisiertem Klon. Ergebnis 5ffdebf und QA d5fd39d (lokales Original 0858cc9) sind auf `feature/studio-002-readiness` gesichert.
+
+Push und Pull Request gegen develop sind freigegeben. Vor einer Integration den Remote-Stand und die gesonderte Merge-Freigabe prüfen. Mandatsbezogene Lesezugriffe richten sich nach den [Arbeitsanweisungen](handbook/operations/ARBEITSANWEISUNGEN.md).
+
+**Keine Freigabe für unbeaufsichtigten autonomen Betrieb.** [Offene Befunde](reports/STUDIO-002.md#offene-technische-befunde) betreffen Gesamtlimits, Rechte, Stopp, Wiederherstellung und Kontextnachweise.
+
+## STUDIO-004
+
+Nächster Auftrag ist die Vorbereitung von v0.19.0 als künftige Grundlage des ersten Spielprojekts. Release und Spielstart sind offen.
