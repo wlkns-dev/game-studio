@@ -23,3 +23,7 @@ Harte Mandatsgrenzen, A0-Sperren und menschlicher Stopp sind nach Kapitel 2 zwin
 ## Wiederaufnahme
 
 Status **Blocked vor Testausführung**. Der Producer hat Quellen ausgewählt, den Auftrag reserviert und die sechs Arbeitsanweisungen abgelegt. Testdatei, Delegation, unabhängige QA und Wiederaufnahme stehen aus. Der lokale Branch `feature/studio-002-readiness` und sein letzter Commit sind der Checkpoint. Verbrauch über Kosten und Tokens war nicht messbar. Vor Fortsetzung per `git status --short --branch` und `git log -1 --oneline` den Stand prüfen und die Entscheidung der Studioleitung zu Ausführungsmodus und Grenzen festhalten.
+
+## Ergänzte Readiness-Kriterien zum Rollenmodell
+
+Grundlage sind der [Entscheidungseintrag](../decisions/STUDIO-002-rollenmodell.md) und das [operative Rollenmodell](../handbook/operations/ROLLENMODELL.md). Bei Wiederaufnahme weist der Producer R-041 im separaten Lieferkontext zu und protokolliert die gezielt geladenen Referenzen und verwendeten Skills. Die Ausführung dokumentiert die konkrete Anwendung anhand der Testdatei und Übergabe. QA prüft in einem eigenen Kontext sowohl das Ergebnis als auch die protokollierte Trennung der Verantwortlichkeiten. Der Checkpoint muss einer neuen Sitzung ermöglichen, die Besetzung und Arbeitsanweisungen über AGENTS.md und den Auftrag zu rekonstruieren. Diese Kriterien sind vorbereitet. Die Ausführung wartet auf die Freigabe am Checkpoint.
