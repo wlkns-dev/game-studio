@@ -6,7 +6,7 @@
 
 <span class="small">G1</span>
 
-### [Concept & Mandate <span class="arrow">↗</span>](#G1)
+### [Concept & Mandate <span class="arrow">↗</span>](../quality-gates/G1.md)
 
 Verständliche Vision, autorisierte Grenzen, priorisierte Hypothesen und Risiken
 
@@ -14,7 +14,7 @@ Entscheidung: Studioleiter
 
 <span class="small">G2</span>
 
-### [Core Validation <span class="arrow">↗</span>](#G2)
+### [Core Validation <span class="arrow">↗</span>](../quality-gates/G2.md)
 
 Spielbarer Kern, vorher definierte Erfolgsschwellen erreicht, menschliche Spieltests, kritische Machbarkeit untersucht
 
@@ -22,7 +22,7 @@ Entscheidung: Game Director nach unabhängiger Bewertung und menschlichen Playte
 
 <span class="small">G3</span>
 
-### [Production Greenlight <span class="arrow">↗</span>](#G3)
+### [Production Greenlight <span class="arrow">↗</span>](../quality-gates/G3.md)
 
 Repräsentativer Slice, gemeinsame Tech/Art-Pipeline, Restkostenprognose, Scope und Ressourcen, Risiken und Qualitätsplan
 
@@ -30,7 +30,7 @@ Entscheidung: Studioleiter oder ausdrücklich vorab erteiltes Produktionsmandat
 
 <span class="small">G4</span>
 
-### [Alpha <span class="arrow">↗</span>](#G4)
+### [Alpha <span class="arrow">↗</span>](../quality-gates/G4.md)
 
 Wesentliche Systeme integriert, Kernloop spielbar, Alpha-Scope abgenommen, reproduzierbarer Build
 
@@ -38,7 +38,7 @@ Entscheidung: Producer nach QA- und Fachreview
 
 <span class="small">G5</span>
 
-### [Beta <span class="arrow">↗</span>](#G5)
+### [Beta <span class="arrow">↗</span>](../quality-gates/G5.md)
 
 Release-Scope vollständig, Content Complete, Feature Freeze, Restfehler und Stabilisierung geplant
 
@@ -46,7 +46,7 @@ Entscheidung: Producer nach QA-Review
 
 <span class="small">G6</span>
 
-### [Release <span class="arrow">↗</span>](#G6)
+### [Release <span class="arrow">↗</span>](../quality-gates/G6.md)
 
 Unveränderter RC, Regression, Zielplattform, Performance, Rechte, Datenschutz, Altersfreigaben, Plattformanforderungen (jeweils soweit zutreffend), Distribution, Support und Recovery nach Bedarf
 

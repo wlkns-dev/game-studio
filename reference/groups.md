@@ -16,7 +16,7 @@ Producer schlägt Profil vor, Studioleiter bestätigt im Mandat; bei wachsendem 
 
 <span class="small">I-01</span>
 
-### [Vision & Mandat <span class="arrow">↗</span>](#I-01)
+### [Vision & Mandat <span class="arrow">↗</span>](../information/I-01.md)
 
 Core
 
@@ -26,7 +26,7 @@ Eigentümer: Studioleiter
 
 <span class="small">I-02</span>
 
-### [Entscheidungen <span class="arrow">↗</span>](#I-02)
+### [Entscheidungen <span class="arrow">↗</span>](../information/I-02.md)
 
 Core
 
@@ -36,7 +36,7 @@ Eigentümer: Producer
 
 <span class="small">I-03</span>
 
-### [Spieldesign <span class="arrow">↗</span>](#I-03)
+### [Spieldesign <span class="arrow">↗</span>](../information/I-03.md)
 
 Core
 
@@ -46,7 +46,7 @@ Eigentümer: Game Director
 
 <span class="small">I-04</span>
 
-### [Backlog <span class="arrow">↗</span>](#I-04)
+### [Backlog <span class="arrow">↗</span>](../information/I-04.md)
 
 Core
 
@@ -56,7 +56,7 @@ Eigentümer: Producer
 
 <span class="small">I-05</span>
 
-### [Risiken <span class="arrow">↗</span>](#I-05)
+### [Risiken <span class="arrow">↗</span>](../information/I-05.md)
 
 Core
 
@@ -66,7 +66,7 @@ Eigentümer: Producer
 
 <span class="small">I-06</span>
 
-### [Machbarkeit <span class="arrow">↗</span>](#I-06)
+### [Machbarkeit <span class="arrow">↗</span>](../information/I-06.md)
 
 Core
 
@@ -76,7 +76,7 @@ Eigentümer: Producer
 
 <span class="small">I-07</span>
 
-### [Technisches Design <span class="arrow">↗</span>](#I-07)
+### [Technisches Design <span class="arrow">↗</span>](../information/I-07.md)
 
 Core
 
@@ -86,7 +86,7 @@ Eigentümer: Technical Director
 
 <span class="small">I-08</span>
 
-### [Kreativleitfaden <span class="arrow">↗</span>](#I-08)
+### [Kreativleitfaden <span class="arrow">↗</span>](../information/I-08.md)
 
 Core
 
@@ -96,7 +96,7 @@ Eigentümer: Art Director
 
 <span class="small">I-09</span>
 
-### [Asset-Liste <span class="arrow">↗</span>](#I-09)
+### [Asset-Liste <span class="arrow">↗</span>](../information/I-09.md)
 
 Bedingt: Assets
 
@@ -106,7 +106,7 @@ Eigentümer: Art Director
 
 <span class="small">I-10</span>
 
-### [Plan & Budget <span class="arrow">↗</span>](#I-10)
+### [Plan & Budget <span class="arrow">↗</span>](../information/I-10.md)
 
 Core
 
@@ -116,7 +116,7 @@ Eigentümer: Producer
 
 <span class="small">I-11</span>
 
-### [Dashboard <span class="arrow">↗</span>](#I-11)
+### [Dashboard <span class="arrow">↗</span>](../information/I-11.md)
 
 Core
 
@@ -126,7 +126,7 @@ Eigentümer: Producer
 
 <span class="small">I-12</span>
 
-### [QA & Tests <span class="arrow">↗</span>](#I-12)
+### [QA & Tests <span class="arrow">↗</span>](../information/I-12.md)
 
 Core
 
@@ -136,7 +136,7 @@ Eigentümer: QA Lead
 
 <span class="small">I-13</span>
 
-### [Fehlerregister <span class="arrow">↗</span>](#I-13)
+### [Fehlerregister <span class="arrow">↗</span>](../information/I-13.md)
 
 Core
 
@@ -146,7 +146,7 @@ Eigentümer: QA Lead
 
 <span class="small">I-14</span>
 
-### [Build-/Testdaten <span class="arrow">↗</span>](#I-14)
+### [Build-/Testdaten <span class="arrow">↗</span>](../information/I-14.md)
 
 Core
 
@@ -156,7 +156,7 @@ Eigentümer: Build Engineer
 
 <span class="small">I-15</span>
 
-### [Experimente <span class="arrow">↗</span>](#I-15)
+### [Experimente <span class="arrow">↗</span>](../information/I-15.md)
 
 Core
 
@@ -166,7 +166,7 @@ Eigentümer: Game Director
 
 <span class="small">I-16</span>
 
-### [Prüfergebnisse <span class="arrow">↗</span>](#I-16)
+### [Prüfergebnisse <span class="arrow">↗</span>](../information/I-16.md)
 
 Core
 
@@ -176,7 +176,7 @@ Eigentümer: QA Lead
 
 <span class="small">I-17</span>
 
-### [Rechte & Compliance <span class="arrow">↗</span>](#I-17)
+### [Rechte & Compliance <span class="arrow">↗</span>](../information/I-17.md)
 
 Core
 
@@ -186,7 +186,7 @@ Eigentümer: Producer
 
 <span class="small">I-18</span>
 
-### [Release & Betrieb <span class="arrow">↗</span>](#I-18)
+### [Release & Betrieb <span class="arrow">↗</span>](../information/I-18.md)
 
 Bedingt: Veröffentlichung
 
@@ -196,7 +196,7 @@ Eigentümer: Release Manager
 
 <span class="small">I-19</span>
 
-### [Recherche <span class="arrow">↗</span>](#I-19)
+### [Recherche <span class="arrow">↗</span>](../information/I-19.md)
 
 Optional: Erkenntnisbedarf
 
@@ -206,7 +206,7 @@ Eigentümer: Research Analyst
 
 <span class="small">I-20</span>
 
-### [Narrative <span class="arrow">↗</span>](#I-20)
+### [Narrative <span class="arrow">↗</span>](../information/I-20.md)
 
 Bedingt: Story
 
@@ -216,7 +216,7 @@ Eigentümer: Narrative Designer
 
 <span class="small">I-21</span>
 
-### [Animation/VFX <span class="arrow">↗</span>](#I-21)
+### [Animation/VFX <span class="arrow">↗</span>](../information/I-21.md)
 
 Bedingt: komplexe Assets
 
@@ -226,7 +226,7 @@ Eigentümer: Art Director
 
 <span class="small">I-22</span>
 
-### [Lokalisierung <span class="arrow">↗</span>](#I-22)
+### [Lokalisierung <span class="arrow">↗</span>](../information/I-22.md)
 
 Bedingt: Sprachversionen
 
@@ -236,7 +236,7 @@ Eigentümer: Localization Specialist
 
 <span class="small">I-23</span>
 
-### [Security <span class="arrow">↗</span>](#I-23)
+### [Security <span class="arrow">↗</span>](../information/I-23.md)
 
 Bedingt: Risiko/Daten/Online
 
@@ -246,7 +246,7 @@ Eigentümer: Technical Director
 
 <span class="small">I-24</span>
 
-### [Kompatibilität/Accessibility <span class="arrow">↗</span>](#I-24)
+### [Kompatibilität/Accessibility <span class="arrow">↗</span>](../information/I-24.md)
 
 Bedingt: Plattform/Anforderungen
 
@@ -256,7 +256,7 @@ Eigentümer: QA Lead
 
 <span class="small">I-25</span>
 
-### [Performance <span class="arrow">↗</span>](#I-25)
+### [Performance <span class="arrow">↗</span>](../information/I-25.md)
 
 Bedingt: Leistungsrisiko
 
@@ -266,7 +266,7 @@ Eigentümer: Technical Director
 
 <span class="small">I-26</span>
 
-### [Balancing <span class="arrow">↗</span>](#I-26)
+### [Balancing <span class="arrow">↗</span>](../information/I-26.md)
 
 Bedingt: Balancingbedarf
 
@@ -276,7 +276,7 @@ Eigentümer: Game Designer
 
 <span class="small">I-27</span>
 
-### [Traceability <span class="arrow">↗</span>](#I-27)
+### [Traceability <span class="arrow">↗</span>](../information/I-27.md)
 
 Bedingt: Nachweispflicht/Komplexität
 
@@ -286,7 +286,7 @@ Eigentümer: QA Lead
 
 <span class="small">I-28</span>
 
-### [Marketing <span class="arrow">↗</span>](#I-28)
+### [Marketing <span class="arrow">↗</span>](../information/I-28.md)
 
 Bedingt: öffentliche Vermarktung
 
@@ -296,7 +296,7 @@ Eigentümer: Marketing Manager
 
 <span class="small">I-29</span>
 
-### [Wartung <span class="arrow">↗</span>](#I-29)
+### [Wartung <span class="arrow">↗</span>](../information/I-29.md)
 
 Bedingt: Support/Betrieb
 
@@ -306,7 +306,7 @@ Eigentümer: Operations Manager
 
 <span class="small">I-30</span>
 
-### [Produktende <span class="arrow">↗</span>](#I-30)
+### [Produktende <span class="arrow">↗</span>](../information/I-30.md)
 
 Bedingt: EOL
 
@@ -316,7 +316,7 @@ Eigentümer: Producer
 
 <span class="small">I-31</span>
 
-### [Studiostandards & Wissen <span class="arrow">↗</span>](#I-31)
+### [Studiostandards & Wissen <span class="arrow">↗</span>](../information/I-31.md)
 
 Studio
 
@@ -326,7 +326,7 @@ Eigentümer: Knowledge Manager
 
 <span class="small">I-32</span>
 
-### [Projektcode <span class="arrow">↗</span>](#I-32)
+### [Projektcode <span class="arrow">↗</span>](../information/I-32.md)
 
 Core: Repository, kein Dokument
 
